@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Corvette C7 Z06",
+    "description": "Corvette de coleccion",
+    "price": 18500,
+    "image": "/img/corvettec7z06.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Rocket Fire",
+    "description": "Coleccion hot wheels lets race netflix",
+    "price": 15750,
+    "image": "/img/rocketfire.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ram 1500 rebel",
+    "description": "2020 Ram 1500 rebel hot wheels coleccion",
+    "price": 11000,
+    "image": "/img/2020ram1500rebel.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Gt schorcher",
+    "description": "Coleccion hot wheels lets race netflix",
+    "price": 64200,
+    "image": "/img/gt-scorcher.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Camaro zlt",
+    "description": "Chevrolet camaro zlt 2017 coleccion hot wheels",
+    "price": 23000,
+    "image": "/img/2017camaeozlt.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Street Shrieker",
+    "description": "Coleccion hot wheels lets race netflix",
+    "price": 9100,
+    "image": "/img/street-shrieker.jpg"
+  }
+]
